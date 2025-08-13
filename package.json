@@ -1,0 +1,26 @@
+{
+  "name": "nodejs-learning",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oleksandr-iefymchuk/nodejs-learning.git"
+  },
+  "author": "Oleksandr Iefymchuk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/oleksandr-iefymchuk/nodejs-learning/issues"
+  },
+  "homepage": "https://github.com/oleksandr-iefymchuk/nodejs-learning#readme",
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
